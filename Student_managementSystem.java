@@ -23,7 +23,7 @@ class Student {
 
         System.out.println("Enter your marks:");
         marks = sc.nextDouble();
-        sc.nextLine(); // ✅ Corrected here
+        sc.nextLine(); 
 
         calculateGrade();
     }
@@ -60,14 +60,14 @@ class StudentManagementSystem {
     Scanner sc = new Scanner(System.in);
 
     public void initializeSystem(int size) {
-        students = new Student[size]; // ✅ Fixed (size instead of Size)
+        students = new Student[size]; //  Fixed (size instead of Size)
         studentCount = 0;
     }
 
     public void addStudent() {
         if (studentCount >= students.length) {
             System.out.println("Can't add more students. Limit reached!");
-            return; // ✅ Prevent adding beyond array size
+            return; //  Prevent adding beyond array size
         }
         Student s = new Student();
         s.inputStudentData();
